@@ -1,0 +1,13 @@
+Practical 5
+
+Aim:
+Declare variables of different types (int, float, char) and constants. Assign values and print them. Experiment with naming conventions and scope.
+
+Concept Used / Relevant Details:
+Variables, constants, identifier naming, and variable scope: Concepts: int, float, char data types, const keyword, naming conventions, and local vs. global scope.
+
+Source:
+Structured_Programming_Practical_File.pdf (included in the repository root).
+
+File:
+Practical_5.c

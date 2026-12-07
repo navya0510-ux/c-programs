@@ -1,0 +1,13 @@
+Practical 16
+
+Aim:
+Write a program to print standard pyramid/star patterns using nested loops.
+
+Concept Used / Relevant Details:
+Nested loops for pattern printing: Concepts: Outer loop for rows, inner loop for columns/spaces, and newline formatting.
+
+Source:
+Structured_Programming_Practical_File.pdf (included in the repository root).
+
+File:
+Practical_16.c

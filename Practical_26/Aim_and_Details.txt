@@ -1,0 +1,13 @@
+Practical 26
+
+Aim:
+Implement a structure for student details. Store multiple students in an array and display their information.
+
+Concept Used / Relevant Details:
+Structures and array of structures in C: Concepts: struct definition, array of structures, and accessing members with the dot (.) operator.
+
+Source:
+Structured_Programming_Practical_File.pdf (included in the repository root).
+
+File:
+Practical_26.c

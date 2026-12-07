@@ -1,0 +1,13 @@
+Practical 25
+
+Aim:
+Use array concept to find transpose of a Matrix
+
+Concept Used / Relevant Details:
+Matrix transpose using 2D arrays: Concepts: Swapping row and column indices (transpose[j][i] = matrix[i][j]).
+
+Source:
+Structured_Programming_Practical_File.pdf (included in the repository root).
+
+File:
+Practical_25.c

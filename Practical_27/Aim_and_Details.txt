@@ -1,0 +1,13 @@
+Practical 27
+
+Aim:
+Create a program to add two distances in inch & feet using the concept of structures.
+
+Concept Used / Relevant Details:
+Adding compound measurements using structures: Concepts: struct members (feet, inch) and converting every 12 inches into 1 foot.
+
+Source:
+Structured_Programming_Practical_File.pdf (included in the repository root).
+
+File:
+Practical_27.c

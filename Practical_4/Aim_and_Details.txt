@@ -1,0 +1,13 @@
+Practical 4
+
+Aim:
+Write a C program to take user input of name, age, and marks in three subjects. Print the details in a formatted way.
+
+Concept Used / Relevant Details:
+Formatted console input and output in C: Concepts: scanf(), printf(), character arrays for strings, format specifiers (%s, %d, %.2f), and address-of operator (&).
+
+Source:
+Structured_Programming_Practical_File.pdf (included in the repository root).
+
+File:
+Practical_4.c

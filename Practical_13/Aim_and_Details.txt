@@ -1,0 +1,13 @@
+Practical 13
+
+Aim:
+Create a program to count the digits in a number and then print the reverse of the number also.
+
+Concept Used / Relevant Details:
+Counting and reversing digits of an integer: Concepts: while loop, modulo (%) and division (/), digit counter, and reverse accumulation.
+
+Source:
+Structured_Programming_Practical_File.pdf (included in the repository root).
+
+File:
+Practical_13.c
